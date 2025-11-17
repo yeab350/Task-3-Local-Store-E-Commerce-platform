@@ -1,0 +1,497 @@
+[
+  {
+    "name": "Whole Milk 1L",
+    "description": "Fresh pasteurized whole milk, 1 liter carton.",
+    "price": 1.49,
+    "image": "/uploads/images/whole-milk-1l-01.png",
+    "category": "Dairy",
+    "stock": 120,
+    "rating": 4.6
+  },
+  {
+    "name": "Brown Eggs (12)",
+    "description": "Free-range brown eggs, dozen pack.",
+    "price": 2.99,
+    "image": "/uploads/images/brown-eggs-12-02.png",
+    "category": "Dairy",
+    "stock": 80,
+    "rating": 4.7
+  },
+  {
+    "name": "Salted Butter 200g",
+    "description": "Creamy salted butter, 200g block.",
+    "price": 2.39,
+    "image": "/uploads/images/salted-butter-200g-03.png",
+    "category": "Dairy",
+    "stock": 60,
+    "rating": 4.5
+  },
+  {
+    "name": "White Bread Loaf",
+    "description": "Soft sandwich bread, bakery fresh.",
+    "price": 1.19,
+    "image": "/uploads/images/white-bread-loaf-04.png",
+    "category": "Bakery",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "description": "Whole wheat sandwich bread, high fiber.",
+    "price": 1.49,
+    "image": "/uploads/images/whole-wheat-bread-05.png",
+    "category": "Bakery",
+    "stock": 90,
+    "rating": 4.4
+  },
+  {
+    "name": "Bananas (1kg)",
+    "description": "Fresh ripe bananas, approximately 5-7 pcs.",
+    "price": 1.09,
+    "image": "/uploads/images/bananas-1kg-06.png",
+    "category": "Produce",
+    "stock": 200,
+    "rating": 4.8
+  },
+  {
+    "name": "Red Apples (1kg)",
+    "description": "Crisp red apples, locally sourced when available.",
+    "price": 2.49,
+    "image": "/uploads/images/red-apples-1kg-07.png",
+    "category": "Produce",
+    "stock": 150,
+    "rating": 4.6
+  },
+  {
+    "name": "Tomatoes (500g)",
+    "description": "Juicy tomatoes perfect for salads and cooking.",
+    "price": 1.29,
+    "image": "/uploads/images/tomatoes-500g-08.png",
+    "category": "Produce",
+    "stock": 140,
+    "rating": 4.4
+  },
+  {
+    "name": "Onions (1kg)",
+    "description": "Yellow onions for everyday cooking.",
+    "price": 1.19,
+    "image": "/uploads/images/onions-1kg-09.png",
+    "category": "Produce",
+    "stock": 160,
+    "rating": 4.3
+  },
+  {
+    "name": "Potatoes (2kg)",
+    "description": "All-purpose potatoes, versatile and delicious.",
+    "price": 2.49,
+    "image": "/uploads/images/potatoes-2kg-10.png",
+    "category": "Produce",
+    "stock": 130,
+    "rating": 4.5
+  },
+  {
+    "name": "Basmati Rice 5kg",
+    "description": "Long-grain basmati rice with rich aroma.",
+    "price": 9.99,
+    "image": "/uploads/images/basmati-rice-5kg-11.png",
+    "category": "Pantry",
+    "stock": 50,
+    "rating": 4.7
+  },
+  {
+    "name": "All-Purpose Flour 2kg",
+    "description": "Premium all-purpose wheat flour.",
+    "price": 3.49,
+    "image": "/uploads/images/all-purpose-flour-2kg-12.png",
+    "category": "Pantry",
+    "stock": 70,
+    "rating": 4.5
+  },
+  {
+    "name": "Granulated Sugar 2kg",
+    "description": "Fine granulated white sugar.",
+    "price": 2.99,
+    "image": "/uploads/images/granulated-sugar-2kg-13.png",
+    "category": "Pantry",
+    "stock": 90,
+    "rating": 4.4
+  },
+  {
+    "name": "Sunflower Oil 1L",
+    "description": "Refined sunflower cooking oil.",
+    "price": 3.29,
+    "image": "/uploads/images/sunflower-oil-1l-14.png",
+    "category": "Pantry",
+    "stock": 80,
+    "rating": 4.5
+  },
+  {
+    "name": "Table Salt 1kg",
+    "description": "Iodized table salt for everyday use.",
+    "price": 0.79,
+    "image": "/uploads/images/table-salt-1kg-15.png",
+    "category": "Pantry",
+    "stock": 200,
+    "rating": 4.3
+  },
+  {
+    "name": "Black Tea Bags (100)",
+    "description": "Strong and flavorful black tea bags.",
+    "price": 3.99,
+    "image": "/uploads/images/black-tea-bags-100-16.png",
+    "category": "Beverages",
+    "stock": 60,
+    "rating": 4.6
+  },
+  {
+    "name": "Ground Coffee 250g",
+    "description": "Medium roast ground coffee for filter or press.",
+    "price": 4.99,
+    "image": "/uploads/images/ground-coffee-250g-17.png",
+    "category": "Beverages",
+    "stock": 70,
+    "rating": 4.5
+  },
+  {
+    "name": "Orange Juice 1L",
+    "description": "100% orange juice, no added sugar.",
+    "price": 2.49,
+    "image": "/uploads/images/orange-juice-1l-18.png",
+    "category": "Beverages",
+    "stock": 90,
+    "rating": 4.4
+  },
+  {
+    "name": "Sparkling Water 1.5L",
+    "description": "Refreshing carbonated water, unflavored.",
+    "price": 0.99,
+    "image": "/uploads/images/sparkling-water-1-5l-19.png",
+    "category": "Beverages",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "name": "Potato Chips 150g",
+    "description": "Classic salted potato chips.",
+    "price": 1.49,
+    "image": "/uploads/images/potato-chips-150g-20.png",
+    "category": "Snacks",
+    "stock": 110,
+    "rating": 4.1
+  },
+  {
+    "name": "Chocolate Bar 100g",
+    "description": "Milk chocolate bar with creamy texture.",
+    "price": 1.29,
+    "image": "/uploads/images/chocolate-bar-100g-21.png",
+    "category": "Snacks",
+    "stock": 120,
+    "rating": 4.3
+  },
+  {
+    "name": "Oats 1kg",
+    "description": "Whole rolled oats for healthy breakfasts.",
+    "price": 2.79,
+    "image": "/uploads/images/oats-1kg-22.png",
+    "category": "Pantry",
+    "stock": 75,
+    "rating": 4.6
+  },
+  {
+    "name": "Yogurt Plain 500g",
+    "description": "Natural plain yogurt with live cultures.",
+    "price": 1.79,
+    "image": "/uploads/images/yogurt-plain-500g-23.png",
+    "category": "Dairy",
+    "stock": 85,
+    "rating": 4.5
+  },
+  {
+    "name": "Dishwashing Liquid 500ml",
+    "description": "Cuts grease effectively with fresh scent.",
+    "price": 1.69,
+    "image": "/uploads/images/dishwashing-liquid-500ml-24.png",
+    "category": "Household",
+    "stock": 90,
+    "rating": 4.4
+  },
+  {
+    "name": "Toilet Paper (6 rolls)",
+    "description": "Soft and strong bathroom tissue.",
+    "price": 3.49,
+    "image": "/uploads/images/toilet-paper-6-rolls-25.png",
+    "category": "Household",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "name": "Cheddar Cheese 200g",
+    "description": "Sharp cheddar cheese block.",
+    "price": 2.99,
+    "image": "/uploads/images/cheddar-cheese-200g-26.png",
+    "category": "Dairy",
+    "stock": 70,
+    "rating": 4.6
+  },
+  {
+    "name": "Mozzarella Cheese 200g",
+    "description": "Soft mozzarella cheese, perfect for pizza.",
+    "price": 2.79,
+    "image": "/uploads/images/mozzarella-cheese-200g-27.png",
+    "category": "Dairy",
+    "stock": 65,
+    "rating": 4.5
+  },
+  {
+    "name": "Chicken Breast 1kg",
+    "description": "Skinless boneless chicken breasts.",
+    "price": 6.99,
+    "image": "/uploads/images/chicken-breast-1kg-28.png",
+    "category": "Meat",
+    "stock": 60,
+    "rating": 4.5
+  },
+  {
+    "name": "Ground Beef 1kg",
+    "description": "Fresh ground beef, 80/20.",
+    "price": 7.99,
+    "image": "/uploads/images/ground-beef-1kg-29.png",
+    "category": "Meat",
+    "stock": 55,
+    "rating": 4.4
+  },
+  {
+    "name": "Salmon Fillets 400g",
+    "description": "Skin-on salmon fillets.",
+    "price": 8.49,
+    "image": "/uploads/images/salmon-fillets-400g-30.png",
+    "category": "Seafood",
+    "stock": 40,
+    "rating": 4.7
+  },
+  {
+    "name": "Frozen Peas 1kg",
+    "description": "Tender green peas, frozen for freshness.",
+    "price": 2.19,
+    "image": "/uploads/images/frozen-peas-1kg-31.png",
+    "category": "Frozen",
+    "stock": 80,
+    "rating": 4.5
+  },
+  {
+    "name": "Frozen Pizza Margherita",
+    "description": "Wood-fired style margherita pizza.",
+    "price": 3.99,
+    "image": "/uploads/images/frozen-pizza-margherita-32.png",
+    "category": "Frozen",
+    "stock": 70,
+    "rating": 4.3
+  },
+  {
+    "name": "Breakfast Cereal 500g",
+    "description": "Classic corn flakes cereal.",
+    "price": 2.69,
+    "image": "/uploads/images/breakfast-cereal-500g-33.png",
+    "category": "Pantry",
+    "stock": 85,
+    "rating": 4.2
+  },
+  {
+    "name": "Ketchup 500ml",
+    "description": "Tomato ketchup in squeeze bottle.",
+    "price": 1.99,
+    "image": "/uploads/images/ketchup-500ml-34.png",
+    "category": "Pantry",
+    "stock": 90,
+    "rating": 4.4
+  },
+  {
+    "name": "Mayonnaise 400ml",
+    "description": "Creamy mayonnaise jar.",
+    "price": 2.19,
+    "image": "/uploads/images/mayonnaise-400ml-35.png",
+    "category": "Pantry",
+    "stock": 80,
+    "rating": 4.3
+  },
+  {
+    "name": "Pasta Spaghetti 500g",
+    "description": "Durum wheat spaghetti pasta.",
+    "price": 1.29,
+    "image": "/uploads/images/pasta-spaghetti-500g-36.png",
+    "category": "Pantry",
+    "stock": 120,
+    "rating": 4.5
+  },
+  {
+    "name": "Pasta Penne 500g",
+    "description": "Durum wheat penne pasta.",
+    "price": 1.29,
+    "image": "/uploads/images/pasta-penne-500g-37.png",
+    "category": "Pantry",
+    "stock": 110,
+    "rating": 4.4
+  },
+  {
+    "name": "Canned Tuna 185g",
+    "description": "Chunk light tuna in brine.",
+    "price": 1.59,
+    "image": "/uploads/images/canned-tuna-185g-38.png",
+    "category": "Pantry",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "name": "Canned Beans 400g",
+    "description": "Cooked kidney beans, ready to eat.",
+    "price": 0.99,
+    "image": "/uploads/images/canned-beans-400g-39.png",
+    "category": "Pantry",
+    "stock": 130,
+    "rating": 4.3
+  },
+  {
+    "name": "Cooking Cream 200ml",
+    "description": "Light cooking cream for sauces.",
+    "price": 1.39,
+    "image": "/uploads/images/cooking-cream-200ml-40.png",
+    "category": "Dairy",
+    "stock": 75,
+    "rating": 4.2
+  },
+  {
+    "name": "Shampoo 400ml",
+    "description": "Daily care shampoo for all hair types.",
+    "price": 3.49,
+    "image": "/uploads/images/shampoo-400ml-41.png",
+    "category": "Personal Care",
+    "stock": 90,
+    "rating": 4.1
+  },
+  {
+    "name": "Hand Soap 300ml",
+    "description": "Liquid hand soap with moisturizers.",
+    "price": 1.49,
+    "image": "/uploads/images/hand-soap-300ml-42.png",
+    "category": "Personal Care",
+    "stock": 110,
+    "rating": 4.2
+  },
+  {
+    "name": "Laundry Detergent 2L",
+    "description": "Concentrated liquid laundry detergent.",
+    "price": 6.49,
+    "image": "/uploads/images/laundry-detergent-2l-43.png",
+    "category": "Household",
+    "stock": 70,
+    "rating": 4.4
+  },
+  {
+    "name": "Paper Towels (2 rolls)",
+    "description": "Absorbent kitchen paper towels.",
+    "price": 2.29,
+    "image": "/uploads/images/paper-towels-2-rolls-44.png",
+    "category": "Household",
+    "stock": 95,
+    "rating": 4.2
+  },
+  {
+    "name": "Butter Cookies 200g",
+    "description": "Crispy butter cookies in sleeve.",
+    "price": 1.99,
+    "image": "/uploads/images/butter-cookies-200g-45.png",
+    "category": "Snacks",
+    "stock": 85,
+    "rating": 4.3
+  },
+  {
+    "name": "Peanut Butter 340g",
+    "description": "Smooth peanut butter jar.",
+    "price": 2.79,
+    "image": "/uploads/images/peanut-butter-340g-46.png",
+    "category": "Pantry",
+    "stock": 65,
+    "rating": 4.5
+  },
+  {
+    "name": "Jam Strawberry 370g",
+    "description": "Strawberry fruit spread.",
+    "price": 2.29,
+    "image": "/uploads/images/jam-strawberry-370g-47.png",
+    "category": "Pantry",
+    "stock": 70,
+    "rating": 4.4
+  },
+  {
+    "name": "Ice Cream Vanilla 1L",
+    "description": "Classic vanilla ice cream tub.",
+    "price": 3.49,
+    "image": "/uploads/images/ice-cream-vanilla-1l-48.png",
+    "category": "Frozen",
+    "stock": 60,
+    "rating": 4.6
+  },
+  {
+    "name": "Cheese Slices 200g",
+    "description": "Processed cheese slices.",
+    "price": 2.19,
+    "image": "/uploads/images/cheese-slices-200g-49.png",
+    "category": "Dairy",
+    "stock": 80,
+    "rating": 4.1
+  },
+  {
+    "name": "Lettuce (1 head)",
+    "description": "Crisp iceberg lettuce head.",
+    "price": 1.09,
+    "image": "/uploads/images/lettuce-1-head-50.png",
+    "category": "Produce",
+    "stock": 90,
+    "rating": 4.2
+  },
+  {
+    "name": "Cucumber 500g",
+    "description": "Fresh cucumbers for salads.",
+    "price": 0.99,
+    "image": "/uploads/images/cucumber-500g-51.png",
+    "category": "Produce",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "name": "Carrots 1kg",
+    "description": "Crunchy orange carrots.",
+    "price": 1.29,
+    "image": "/uploads/images/carrots-1kg-52.png",
+    "category": "Produce",
+    "stock": 120,
+    "rating": 4.3
+  },
+  {
+    "name": "Grapes 1kg",
+    "description": "Sweet seedless grapes.",
+    "price": 2.99,
+    "image": "/uploads/images/grapes-1kg-53.png",
+    "category": "Produce",
+    "stock": 100,
+    "rating": 4.5
+  },
+  {
+    "name": "Oranges 1kg",
+    "description": "Juicy oranges packed with vitamin C.",
+    "price": 2.29,
+    "image": "/uploads/images/oranges-1kg-54.png",
+    "category": "Produce",
+    "stock": 110,
+    "rating": 4.4
+  },
+  {
+    "name": "Water 500ml (6 pack)",
+    "description": "Natural mineral water, 6 small bottles.",
+    "price": 1.99,
+    "image": "/uploads/images/water-500ml-6-pack-55.png",
+    "category": "Beverages",
+    "stock": 100,
+    "rating": 4.2
+  }
+]
